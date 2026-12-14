@@ -40,7 +40,7 @@ export const features: Feature[] = [
   { icon: Users, value: "2", title: "группы", text: "Ребёнок в кругу сверстников и в понятном ему ритме дня." },
   { icon: Languages, value: "RU", title: "Русский язык обучения", text: "Все занятия и общение в группах проходят на русском языке." },
   { icon: UtensilsCrossed, value: "5", title: "Пятиразовое питание", text: "Регулярное питание — часть заботы о ребёнке в течение дня." },
-  { icon: Clock3, value: "08–18", title: "Удобный режим", text: "Детский сад работает с 08:00 до 18:00." },
+  { icon: Clock3, value: "08–18:30", title: "Удобный режим", text: "Детский сад работает с 08:00 до 18:30." },
 ];
 
 export const groups = {

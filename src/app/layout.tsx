@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: meta.description,
   applicationName: site.name,
   alternates: { canonical: "/" },
-  keywords: ["детский сад", "STARTLINE", "Стартлайн", "детский сад Ходжанова", "частный детский сад", "садик с 1,5 лет"],
+  keywords: ["детский сад", "STARTLINE", "Стартлайн", "детский сад Калдыбаева", "частный детский сад", "садик с 1,5 лет"],
   openGraph: {
     type: "website",
     locale: "ru_RU",
@@ -43,7 +43,7 @@ const jsonLd = {
   "@type": "Preschool",
   name: site.name,
   url: SITE_URL,
-  telephone: site.phone.display,
+  telephone: site.phone.tel,
   sameAs: [site.instagram.url],
   address: { "@type": "PostalAddress", streetAddress: site.address },
   openingHoursSpecification: {
