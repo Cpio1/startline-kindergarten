@@ -50,7 +50,7 @@ export function DesktopHeader() {
                   href={`#${item.id}`}
                   aria-current={active === item.id ? "true" : undefined}
                   className={cn(
-                    "relative rounded-full px-2.5 py-2 text-[14px] font-semibold transition-colors xl:px-3.5",
+                    "relative whitespace-nowrap rounded-full px-2 py-2 text-[13.5px] font-semibold transition-colors xl:px-3.5 xl:text-[14px]",
                     active === item.id ? "text-blue" : "text-navy/75 hover:text-navy",
                   )}
                 >

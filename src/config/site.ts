@@ -53,6 +53,7 @@ export const nav = [
   { id: "groups", label: "Группы" },
   { id: "nutrition", label: "Питание" },
   { id: "gallery", label: "Галерея" },
+  { id: "news", label: "Новости" },
   { id: "documents", label: "Документы" },
   { id: "contacts", label: "Контакты" },
 ] as const;
@@ -65,3 +66,6 @@ export const documentsFolder = {
   id: "1Z2QUjRA0DBZ3gAJqvfTtYpCngjQ6HIi6",
   url: "https://drive.google.com/drive/folders/1Z2QUjRA0DBZ3gAJqvfTtYpCngjQ6HIi6",
 };
+
+/** News are published on a separate Tilda page; the site only links to it (no embedding, no copied posts). */
+export const newsUrl = "https://2026-2027.tilda.ws/";

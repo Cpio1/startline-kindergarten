@@ -9,6 +9,7 @@ import { DesktopGallery } from "./DesktopGallery";
 import { DesktopGroups } from "./DesktopGroups";
 import { DesktopHeader } from "./DesktopHeader";
 import { DesktopHero } from "./DesktopHero";
+import { DesktopNews } from "./DesktopNews";
 import { DesktopNutrition } from "./DesktopNutrition";
 
 /** Desktop composition (≥1024px). The mobile layout lives in /mobile-website. */
@@ -24,6 +25,7 @@ export function DesktopSite({ data }: { data: SiteData }) {
         <DesktopGroups />
         <DesktopNutrition />
         <DesktopGallery images={data.gallery} />
+        <DesktopNews />
         <DesktopDocuments documents={data.documents} />
         <DesktopContacts />
       </main>

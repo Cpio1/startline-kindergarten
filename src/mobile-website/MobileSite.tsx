@@ -9,6 +9,7 @@ import { MobileGallery } from "./MobileGallery";
 import { MobileGroups } from "./MobileGroups";
 import { MobileHeader } from "./MobileHeader";
 import { MobileHero } from "./MobileHero";
+import { MobileNews } from "./MobileNews";
 import { MobileNutrition } from "./MobileNutrition";
 
 /** Phone & tablet composition (<1024px) — designed on its own, not a scaled-down desktop. */
@@ -24,6 +25,7 @@ export function MobileSite({ data }: { data: SiteData }) {
         <MobileGroups />
         <MobileNutrition />
         <MobileGallery images={data.gallery} />
+        <MobileNews />
         <MobileDocuments documents={data.documents} />
         <MobileContacts />
       </main>
